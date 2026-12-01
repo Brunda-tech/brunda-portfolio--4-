@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-30T11:05:37.885Z",
+ "generatedAt": "2026-12-01T00:14:41.468Z",
  "leetcode": {
   "username": "Brunda-17",
-  "solved": 242,
-  "easy": 160,
+  "solved": 243,
+  "easy": 161,
   "medium": 74,
   "hard": 8,
   "totals": {
@@ -14,6 +14,11 @@
   },
   "ranking": 703197,
   "recent": [
+   {
+    "title": "Maximum Score After Splitting a String",
+    "slug": "maximum-score-after-splitting-a-string",
+    "timestamp": 1796047764
+   },
    {
     "title": "Maximum Value of an Ordered Triplet I",
     "slug": "maximum-value-of-an-ordered-triplet-i",
@@ -58,11 +63,6 @@
     "title": "Delete Greatest Value in Each Row",
     "slug": "delete-greatest-value-in-each-row",
     "timestamp": 1795059114
-   },
-   {
-    "title": "Find Smallest Letter Greater Than Target",
-    "slug": "find-smallest-letter-greater-than-target",
-    "timestamp": 1795058472
    }
   ]
  },
@@ -1900,6 +1900,11 @@
    },
    {
     "date": "2026-11-30",
+    "count": 1,
+    "level": 1
+   },
+   {
+    "date": "2026-12-01",
     "count": 0,
     "level": 0
    }
