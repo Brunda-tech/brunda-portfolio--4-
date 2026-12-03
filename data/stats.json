@@ -1,19 +1,29 @@
 {
- "generatedAt": "2026-12-02T14:03:03.083Z",
+ "generatedAt": "2026-12-03T16:46:23.229Z",
  "leetcode": {
   "username": "Brunda-17",
-  "solved": 243,
+  "solved": 245,
   "easy": 160,
   "medium": 75,
-  "hard": 8,
+  "hard": 10,
   "totals": {
    "all": 4129,
    "easy": 978,
    "medium": 2155,
    "hard": 996
   },
-  "ranking": 700210,
+  "ranking": 693223,
   "recent": [
+   {
+    "title": "Merge k Sorted Lists",
+    "slug": "merge-k-sorted-lists",
+    "timestamp": 1796281942
+   },
+   {
+    "title": "IPO",
+    "slug": "ipo",
+    "timestamp": 1796281689
+   },
    {
     "title": "Maximum Score After Splitting a String",
     "slug": "maximum-score-after-splitting-a-string",
@@ -53,16 +63,6 @@
     "title": "Minimum Size Subarray Sum",
     "slug": "minimum-size-subarray-sum",
     "timestamp": 1795101944
-   },
-   {
-    "title": "Longest Substring Without Repeating Characters",
-    "slug": "longest-substring-without-repeating-characters",
-    "timestamp": 1795101202
-   },
-   {
-    "title": "Delete Greatest Value in Each Row",
-    "slug": "delete-greatest-value-in-each-row",
-    "timestamp": 1795059114
    }
   ]
  },
@@ -1910,6 +1910,11 @@
    },
    {
     "date": "2026-12-02",
+    "count": 0,
+    "level": 0
+   },
+   {
+    "date": "2026-12-03",
     "count": 0,
     "level": 0
    }
