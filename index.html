@@ -70,8 +70,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 /* hero orb */
 .orb-wrap{display:grid;place-items:center;perspective:900px}
 .orb{position:relative;width:min(340px,70vw);aspect-ratio:1;transform-style:preserve-3d;transition:transform .15s}
-.orb .core{position:absolute;inset:22%;border-radius:50%;background:var(--grad);display:grid;place-items:center;
-  font-size:3.4rem;font-weight:700;color:#07101f;box-shadow:0 0 80px rgba(0,229,195,.45),0 0 140px rgba(124,92,255,.35);animation:pulse 4s ease-in-out infinite}
+.orb .core{position:absolute;inset:22%;border-radius:50%;overflow:hidden;background:var(--grad);
+  box-shadow:0 0 80px rgba(0,229,195,.45),0 0 140px rgba(124,92,255,.35);animation:pulse 4s ease-in-out infinite}
+.orb .core img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 32%;transform:scale(1.45)}
 .ring{position:absolute;inset:0;border-radius:50%;border:1.5px dashed var(--a1);opacity:.7;animation:spin 18s linear infinite}
 .ring.r2{inset:-9%;border:1.5px solid var(--a2);opacity:.35;animation-duration:26s;animation-direction:reverse}
 .ring.r3{inset:9%;border:1px dotted var(--a3);animation-duration:12s}
@@ -305,7 +306,7 @@ footer{text-align:center;padding:36px 6vw;color:var(--muted);font-size:.85rem;bo
   <div class="orb-wrap reveal d2">
     <div class="orb" id="orb">
       <div class="ring r2"></div><div class="ring"></div><div class="ring r3"></div>
-      <div class="core">BS</div>
+      <div class="core"><img src="Bruu.jpeg" alt="Brunda S"></div>
       <span class="chip">Java</span><span class="chip">Python</span><span class="chip">ML</span><span class="chip">DSA</span>
     </div>
   </div>
