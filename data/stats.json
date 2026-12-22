@@ -1,19 +1,29 @@
 {
- "generatedAt": "2026-12-22T09:51:19.006Z",
+ "generatedAt": "2026-12-22T17:23:45.119Z",
  "leetcode": {
   "username": "Brunda-17",
-  "solved": 245,
+  "solved": 247,
   "easy": 160,
-  "medium": 75,
-  "hard": 10,
+  "medium": 76,
+  "hard": 11,
   "totals": {
    "all": 4152,
    "easy": 982,
    "medium": 2166,
    "hard": 1004
   },
-  "ranking": 699399,
+  "ranking": 699751,
   "recent": [
+   {
+    "title": "Remove K Digits",
+    "slug": "remove-k-digits",
+    "timestamp": 1797953914
+   },
+   {
+    "title": "Largest Rectangle in Histogram",
+    "slug": "largest-rectangle-in-histogram",
+    "timestamp": 1797951514
+   },
    {
     "title": "Merge k Sorted Lists",
     "slug": "merge-k-sorted-lists",
@@ -53,16 +63,6 @@
     "title": "Maximum Area of Longest Diagonal Rectangle",
     "slug": "maximum-area-of-longest-diagonal-rectangle",
     "timestamp": 1795532024
-   },
-   {
-    "title": "Longest Repeating Character Replacement",
-    "slug": "longest-repeating-character-replacement",
-    "timestamp": 1795191396
-   },
-   {
-    "title": "Minimum Size Subarray Sum",
-    "slug": "minimum-size-subarray-sum",
-    "timestamp": 1795101944
    }
   ]
  },
