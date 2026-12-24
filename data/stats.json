@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:51:56.483Z",
+ "generatedAt": "2026-12-24T17:01:56.649Z",
  "leetcode": {
   "username": "Brunda-17",
   "solved": 247,
@@ -12,8 +12,18 @@
    "medium": 2166,
    "hard": 1004
   },
-  "ranking": 693017,
+  "ranking": 693316,
   "recent": [
+   {
+    "title": "Contains Duplicate II",
+    "slug": "contains-duplicate-ii",
+    "timestamp": 1798127524
+   },
+   {
+    "title": "Sliding Window Maximum",
+    "slug": "sliding-window-maximum",
+    "timestamp": 1798126987
+   },
    {
     "title": "Remove K Digits",
     "slug": "remove-k-digits",
@@ -53,16 +63,6 @@
     "title": "Longest Increasing Path in a Matrix",
     "slug": "longest-increasing-path-in-a-matrix",
     "timestamp": 1795590310
-   },
-   {
-    "title": "Kth Largest Element in an Array",
-    "slug": "kth-largest-element-in-an-array",
-    "timestamp": 1795589189
-   },
-   {
-    "title": "Maximum Area of Longest Diagonal Rectangle",
-    "slug": "maximum-area-of-longest-diagonal-rectangle",
-    "timestamp": 1795532024
    }
   ]
  },
