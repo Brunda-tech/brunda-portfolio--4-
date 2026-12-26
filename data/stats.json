@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-26T15:49:58.684Z",
+ "generatedAt": "2026-12-26T19:55:55.068Z",
  "leetcode": {
   "username": "Brunda-17",
-  "solved": 249,
+  "solved": 250,
   "easy": 160,
-  "medium": 77,
+  "medium": 78,
   "hard": 12,
   "totals": {
    "all": 4152,
@@ -14,6 +14,16 @@
   },
   "ranking": 686856,
   "recent": [
+   {
+    "title": "Intersection of Two Linked Lists",
+    "slug": "intersection-of-two-linked-lists",
+    "timestamp": 1798302660
+   },
+   {
+    "title": "Linked List Cycle II",
+    "slug": "linked-list-cycle-ii",
+    "timestamp": 1798301909
+   },
    {
     "title": "Linked List Cycle",
     "slug": "linked-list-cycle",
@@ -53,16 +63,6 @@
     "title": "Largest Rectangle in Histogram",
     "slug": "largest-rectangle-in-histogram",
     "timestamp": 1797951514
-   },
-   {
-    "title": "Merge k Sorted Lists",
-    "slug": "merge-k-sorted-lists",
-    "timestamp": 1796281942
-   },
-   {
-    "title": "IPO",
-    "slug": "ipo",
-    "timestamp": 1796281689
    }
   ]
  },
