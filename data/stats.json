@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T09:26:31.285Z",
+ "generatedAt": "2026-12-26T15:49:58.684Z",
  "leetcode": {
   "username": "Brunda-17",
   "solved": 249,
@@ -12,8 +12,18 @@
    "medium": 2166,
    "hard": 1004
   },
-  "ranking": 693604,
+  "ranking": 686856,
   "recent": [
+   {
+    "title": "Linked List Cycle",
+    "slug": "linked-list-cycle",
+    "timestamp": 1798298338
+   },
+   {
+    "title": "Rotate List",
+    "slug": "rotate-list",
+    "timestamp": 1798297434
+   },
    {
     "title": "Minimum Window Substring",
     "slug": "minimum-window-substring",
@@ -53,16 +63,6 @@
     "title": "IPO",
     "slug": "ipo",
     "timestamp": 1796281689
-   },
-   {
-    "title": "Maximum Score After Splitting a String",
-    "slug": "maximum-score-after-splitting-a-string",
-    "timestamp": 1796047764
-   },
-   {
-    "title": "Maximum Value of an Ordered Triplet I",
-    "slug": "maximum-value-of-an-ordered-triplet-i",
-    "timestamp": 1795792466
    }
   ]
  },
