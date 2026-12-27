@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T02:43:34.568Z",
+ "generatedAt": "2026-12-27T09:49:40.994Z",
  "leetcode": {
   "username": "Brunda-17",
   "solved": 250,
@@ -7,17 +7,42 @@
   "medium": 78,
   "hard": 12,
   "totals": {
-   "all": 4152,
-   "easy": 982,
-   "medium": 2166,
-   "hard": 1004
+   "all": 4156,
+   "easy": 983,
+   "medium": 2168,
+   "hard": 1005
   },
   "ranking": 686856,
   "recent": [
    {
+    "title": "Is Subsequence",
+    "slug": "is-subsequence",
+    "timestamp": 1798364347
+   },
+   {
+    "title": "Rotate Array",
+    "slug": "rotate-array",
+    "timestamp": 1798363718
+   },
+   {
+    "title": "Container With Most Water",
+    "slug": "container-with-most-water",
+    "timestamp": 1798363336
+   },
+   {
+    "title": "Merge Two Sorted Lists",
+    "slug": "merge-two-sorted-lists",
+    "timestamp": 1798350564
+   },
+   {
+    "title": "Reverse Linked List",
+    "slug": "reverse-linked-list",
+    "timestamp": 1798350379
+   },
+   {
     "title": "Intersection of Two Linked Lists",
     "slug": "intersection-of-two-linked-lists",
-    "timestamp": 1798302660
+    "timestamp": 1798347251
    },
    {
     "title": "Linked List Cycle II",
@@ -38,31 +63,6 @@
     "title": "Minimum Window Substring",
     "slug": "minimum-window-substring",
     "timestamp": 1798272080
-   },
-   {
-    "title": "Remove Nth Node From End of List",
-    "slug": "remove-nth-node-from-end-of-list",
-    "timestamp": 1798270258
-   },
-   {
-    "title": "Contains Duplicate II",
-    "slug": "contains-duplicate-ii",
-    "timestamp": 1798127524
-   },
-   {
-    "title": "Sliding Window Maximum",
-    "slug": "sliding-window-maximum",
-    "timestamp": 1798126987
-   },
-   {
-    "title": "Remove K Digits",
-    "slug": "remove-k-digits",
-    "timestamp": 1797953914
-   },
-   {
-    "title": "Largest Rectangle in Histogram",
-    "slug": "largest-rectangle-in-histogram",
-    "timestamp": 1797951514
    }
   ]
  },
