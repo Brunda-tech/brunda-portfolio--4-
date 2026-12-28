@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-28T01:28:35.023Z",
+ "generatedAt": "2026-12-28T19:45:51.845Z",
  "leetcode": {
   "username": "Brunda-17",
-  "solved": 250,
+  "solved": 252,
   "easy": 160,
-  "medium": 78,
+  "medium": 80,
   "hard": 12,
   "totals": {
    "all": 4156,
@@ -12,8 +12,38 @@
    "medium": 2168,
    "hard": 1005
   },
-  "ranking": 683757,
+  "ranking": 684035,
   "recent": [
+   {
+    "title": "Search in Rotated Sorted Array",
+    "slug": "search-in-rotated-sorted-array",
+    "timestamp": 1798471901
+   },
+   {
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "slug": "find-first-and-last-position-of-element-in-sorted-array",
+    "timestamp": 1798471276
+   },
+   {
+    "title": "Sort Colors",
+    "slug": "sort-colors",
+    "timestamp": 1798459959
+   },
+   {
+    "title": "Majority Element II",
+    "slug": "majority-element-ii",
+    "timestamp": 1798458994
+   },
+   {
+    "title": "Majority Element",
+    "slug": "majority-element",
+    "timestamp": 1798458109
+   },
+   {
+    "title": "Largest Number",
+    "slug": "largest-number",
+    "timestamp": 1798457634
+   },
    {
     "title": "Is Subsequence",
     "slug": "is-subsequence",
@@ -33,36 +63,6 @@
     "title": "Merge Two Sorted Lists",
     "slug": "merge-two-sorted-lists",
     "timestamp": 1798350564
-   },
-   {
-    "title": "Reverse Linked List",
-    "slug": "reverse-linked-list",
-    "timestamp": 1798350379
-   },
-   {
-    "title": "Intersection of Two Linked Lists",
-    "slug": "intersection-of-two-linked-lists",
-    "timestamp": 1798347251
-   },
-   {
-    "title": "Linked List Cycle II",
-    "slug": "linked-list-cycle-ii",
-    "timestamp": 1798301909
-   },
-   {
-    "title": "Linked List Cycle",
-    "slug": "linked-list-cycle",
-    "timestamp": 1798298338
-   },
-   {
-    "title": "Rotate List",
-    "slug": "rotate-list",
-    "timestamp": 1798297434
-   },
-   {
-    "title": "Minimum Window Substring",
-    "slug": "minimum-window-substring",
-    "timestamp": 1798272080
    }
   ]
  },
