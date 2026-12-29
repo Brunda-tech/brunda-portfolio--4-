@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T02:45:50.561Z",
+ "generatedAt": "2026-12-29T10:26:30.689Z",
  "leetcode": {
   "username": "Brunda-17",
   "solved": 252,
@@ -14,6 +14,21 @@
   },
   "ranking": 684035,
   "recent": [
+   {
+    "title": "Search a 2D Matrix",
+    "slug": "search-a-2d-matrix",
+    "timestamp": 1798532420
+   },
+   {
+    "title": "Find Peak Element",
+    "slug": "find-peak-element",
+    "timestamp": 1798524600
+   },
+   {
+    "title": "Search in Rotated Sorted Array II",
+    "slug": "search-in-rotated-sorted-array-ii",
+    "timestamp": 1798523836
+   },
    {
     "title": "Search in Rotated Sorted Array",
     "slug": "search-in-rotated-sorted-array",
@@ -48,21 +63,6 @@
     "title": "Is Subsequence",
     "slug": "is-subsequence",
     "timestamp": 1798364347
-   },
-   {
-    "title": "Rotate Array",
-    "slug": "rotate-array",
-    "timestamp": 1798363718
-   },
-   {
-    "title": "Container With Most Water",
-    "slug": "container-with-most-water",
-    "timestamp": 1798363336
-   },
-   {
-    "title": "Merge Two Sorted Lists",
-    "slug": "merge-two-sorted-lists",
-    "timestamp": 1798350564
    }
   ]
  },
