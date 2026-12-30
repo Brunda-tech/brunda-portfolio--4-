@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:41:56.369Z",
+ "generatedAt": "2026-12-30T20:03:30.517Z",
  "leetcode": {
   "username": "Brunda-17",
   "solved": 252,
@@ -14,6 +14,16 @@
   },
   "ranking": 677357,
   "recent": [
+   {
+    "title": "Power of Four",
+    "slug": "power-of-four",
+    "timestamp": 1798644768
+   },
+   {
+    "title": "Power of Three",
+    "slug": "power-of-three",
+    "timestamp": 1798644623
+   },
    {
     "title": "Search a 2D Matrix",
     "slug": "search-a-2d-matrix",
@@ -53,16 +63,6 @@
     "title": "Majority Element",
     "slug": "majority-element",
     "timestamp": 1798458109
-   },
-   {
-    "title": "Largest Number",
-    "slug": "largest-number",
-    "timestamp": 1798457634
-   },
-   {
-    "title": "Is Subsequence",
-    "slug": "is-subsequence",
-    "timestamp": 1798364347
    }
   ]
  },
