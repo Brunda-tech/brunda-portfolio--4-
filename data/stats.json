@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:13:35.878Z",
+ "generatedAt": "2026-12-31T16:38:08.655Z",
  "leetcode": {
   "username": "Brunda-17",
   "solved": 252,
@@ -12,8 +12,18 @@
    "medium": 2168,
    "hard": 1006
   },
-  "ranking": 677357,
+  "ranking": 677686,
   "recent": [
+   {
+    "title": "Subsets",
+    "slug": "subsets",
+    "timestamp": 1798732596
+   },
+   {
+    "title": "Single Number",
+    "slug": "single-number",
+    "timestamp": 1798718948
+   },
    {
     "title": "Power of Four",
     "slug": "power-of-four",
@@ -53,16 +63,6 @@
     "title": "Sort Colors",
     "slug": "sort-colors",
     "timestamp": 1798459959
-   },
-   {
-    "title": "Majority Element II",
-    "slug": "majority-element-ii",
-    "timestamp": 1798458994
-   },
-   {
-    "title": "Majority Element",
-    "slug": "majority-element",
-    "timestamp": 1798458109
    }
   ]
  },
