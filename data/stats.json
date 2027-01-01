@@ -1,10 +1,10 @@
 {
- "generatedAt": "2027-01-01T11:38:42.612Z",
+ "generatedAt": "2027-01-01T19:27:43.179Z",
  "leetcode": {
   "username": "Brunda-17",
-  "solved": 253,
+  "solved": 254,
   "easy": 160,
-  "medium": 81,
+  "medium": 82,
   "hard": 12,
   "totals": {
    "all": 4157,
@@ -14,6 +14,16 @@
   },
   "ranking": 674360,
   "recent": [
+   {
+    "title": "Reverse Linked List II",
+    "slug": "reverse-linked-list-ii",
+    "timestamp": 1798819900
+   },
+   {
+    "title": "Generate Parentheses",
+    "slug": "generate-parentheses",
+    "timestamp": 1798813162
+   },
    {
     "title": "Maximum Product Subarray",
     "slug": "maximum-product-subarray",
@@ -53,16 +63,6 @@
     "title": "Find Peak Element",
     "slug": "find-peak-element",
     "timestamp": 1798524600
-   },
-   {
-    "title": "Search in Rotated Sorted Array II",
-    "slug": "search-in-rotated-sorted-array-ii",
-    "timestamp": 1798523836
-   },
-   {
-    "title": "Search in Rotated Sorted Array",
-    "slug": "search-in-rotated-sorted-array",
-    "timestamp": 1798471901
    }
   ]
  },
