@@ -1,10 +1,10 @@
 {
- "generatedAt": "2027-01-01T03:05:15.417Z",
+ "generatedAt": "2027-01-01T11:38:42.612Z",
  "leetcode": {
   "username": "Brunda-17",
-  "solved": 252,
+  "solved": 253,
   "easy": 160,
-  "medium": 80,
+  "medium": 81,
   "hard": 12,
   "totals": {
    "all": 4157,
@@ -12,8 +12,18 @@
    "medium": 2168,
    "hard": 1006
   },
-  "ranking": 677686,
+  "ranking": 674360,
   "recent": [
+   {
+    "title": "Maximum Product Subarray",
+    "slug": "maximum-product-subarray",
+    "timestamp": 1798784878
+   },
+   {
+    "title": "Majority Element",
+    "slug": "majority-element",
+    "timestamp": 1798784707
+   },
    {
     "title": "Subsets",
     "slug": "subsets",
@@ -53,16 +63,6 @@
     "title": "Search in Rotated Sorted Array",
     "slug": "search-in-rotated-sorted-array",
     "timestamp": 1798471901
-   },
-   {
-    "title": "Find First and Last Position of Element in Sorted Array",
-    "slug": "find-first-and-last-position-of-element-in-sorted-array",
-    "timestamp": 1798471276
-   },
-   {
-    "title": "Sort Colors",
-    "slug": "sort-colors",
-    "timestamp": 1798459959
    }
   ]
  },
